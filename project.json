@@ -1,0 +1,27 @@
+{
+  "overview": "MinuteMaster is a structured meeting minutes generator with a dual-pane live preview, rich text discussion editor, action item tracking, and one-click export to PDF and Markdown. Built for professional teams who need clean, shareable meeting records.",
+  "features": [
+    "Dual-pane editor with live A4 preview",
+    "Rich text discussion notes (bold, lists, links)",
+    "Action items with Task, Owner, and Due Date fields",
+    "Decisions tracker for final calls",
+    "Three meeting templates: Daily Standup, Project Sync, Board Meeting",
+    "Export to PDF and Markdown",
+    "Share link via Base64 URL encoding",
+    "Auto-save to localStorage every 2 seconds",
+    "Keyboard shortcuts (Alt+N, Alt+D)",
+    "Attendee autocomplete picker",
+    "Advertisement banners (top and bottom)",
+    "Navigation links and pinned footer"
+  ],
+  "category": "productivity",
+  "tags": [
+    "meeting-minutes",
+    "productivity",
+    "notes",
+    "export",
+    "rich-text",
+    "react"
+  ],
+  "last_updated": "2026-05-07T05:39:42.164Z"
+}
